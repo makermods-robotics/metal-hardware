@@ -2,6 +2,8 @@
 
 This is the assembly guide for the Metal Arm hardware.
 
+[Metal Arm](https://www.makermods.ai/metal-arm) · [Buy Metal Arm](https://www.makermods.ai/metal-arm-buy) · [Assembly instructions](#step-1-unbox-the-kit) · [MakerMods Lab](https://github.com/makermods-robotics/makermodslab) · [Discord](https://discord.gg/HpXj3ynhhF)
+
 ## Step 1: Unbox the Kit
 
 Open the shipping box and remove the top foam layer. The kit should look similar to the photo below.
